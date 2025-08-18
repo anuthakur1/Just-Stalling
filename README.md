@@ -1,4 +1,4 @@
-https://usaco.org/index.php?page=viewproblem2&cpid=1085
+USACO Bronze 2021 --> https://usaco.org/index.php?page=viewproblem2&cpid=1085
 
 Farmer John has N
  cows (1≤N≤20
